@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.css"
+        integrity="sha512-qjes4kMRtfb2sdliSYNsNcJV92e+oZjG0ef8+GNJqFuqz5VtEt7KDIgNnmHca5BwCmLUZsIld50fTuofNCaDxQ=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <title>Calculation Programs</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #222222;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            background: #ffffff;
+            color: #222222;
+
+            text-align: center;
+
+            padding: 55px 20px 45px;
+
+            border-bottom: 1px solid #eeeeee;
+        }
+
+        .code-icon {
+            font-size: 55px;
+            margin-bottom: 15px;
+            color: #d2691e;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #222222;
+        }
+
+        .hero h1 span {
+            color: #d2691e;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #777777;
+        }
+
+
+        /* ================= BACK BUTTON ================= */
+
+        .back-section {
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        .back-btn {
+            display: inline-block;
+
+            text-decoration: none;
+
+            background: #222222;
+            color: white;
+
+            padding: 10px 20px;
+
+            border-radius: 7px;
+
+            font-size: 15px;
+
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #d2691e;
+            color: white;
+        }
+
+
+        /* ================= PROJECT SECTION ================= */
+
+        .projects {
+            padding: 55px 8% 70px;
+            text-align: center;
+        }
+
+        .projects h2 {
+            font-size: 34px;
+            margin-bottom: 10px;
+            font-weight: 700;
+            color: #222222;
+        }
+
+        .projects > p {
+            color: #777777;
+            font-size: 17px;
+            margin-bottom: 40px;
+        }
+
+
+        /* ================= CARDS ================= */
+
+        .cards {
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 28px;
+
+            margin-top: 10px;
+        }
+
+        .card {
+            background: #ffffff;
+
+            border-radius: 10px;
+
+            padding: 30px 22px 25px;
+
+            border: 1px solid #dddddd;
+
+            box-shadow:
+                0 3px 10px rgba(0, 0, 0, 0.08);
+
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+
+            border-color: #d2691e;
+
+            box-shadow:
+                0 10px 22px rgba(0, 0, 0, 0.14);
+        }
+
+
+        /* ================= ICON ================= */
+
+        .icon {
+            width: 70px;
+            height: 70px;
+
+            border-radius: 8px;
+
+            background: #fff3e8;
+
+            color: #d2691e;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin: 0 auto 20px;
+
+            font-size: 28px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .card:hover .icon {
+            background: #d2691e;
+            color: #ffffff;
+        }
+
+
+        /* ================= CARD TEXT ================= */
+
+        .card h3 {
+            font-size: 23px;
+
+            margin-bottom: 12px;
+
+            color: #222222;
+
+            font-weight: 700;
+        }
+
+        .card p {
+            color: #777777;
+
+            min-height: 48px;
+
+            margin-bottom: 22px;
+
+            font-size: 16px;
+
+            line-height: 1.5;
+        }
+
+
+        /* ================= BUTTON ================= */
+
+        .btn-project {
+            display: inline-block;
+
+            text-decoration: none;
+
+            background: #d2691e;
+
+            color: white;
+
+            padding: 10px 20px;
+
+            border-radius: 7px;
+
+            font-size: 15px;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+        .btn-project:hover {
+            background: #222222;
+            color: white;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #222222;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 22px;
+
+            font-size: 15px;
+        }
+
+
+        /* ================= TABLET ================= */
+
+        @media (max-width: 900px) {
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 600px) {
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 45px 20px 35px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .projects {
+                padding: 45px 6%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="hero">
+
+        <div class="code-icon">
+            &lt;/&gt;
+        </div>
+
+        <h1>
+           Calculation Programs <span>Projects</span>
+        </h1>
+
+        <p>
+            My Javascript Programming Practice Programs
+        </p>
+
+    </section>
+
+
+    <!-- ================= BACK BUTTON ================= -->
+
+    <div class="container">
+
+        <div class="back-section">
+
+            <a href="/index.html" class="back-btn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Home
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section class="projects">
+
+        <h2>
+            My Projects
+        </h2>
+
+        <p>
+            Select a program to open the file
+        </p>
+
+
+        <div class="cards">
+
+    <!-- prog 1 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+        <h3>Addition of Two Numbers</h3>
+        <p>This program adds two numbers and displays their sum.</p>
+        <a href="p1.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 2 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-calculator"></i>
+        </div>
+        <h3>Swap Two Numbers Using a Third Variable</h3>
+        <p>This program exchanges the values of two variables using a temporary variable.</p>
+        <a href="p2.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 3 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+        <h3>Swap Two Numbers Without a Third Variable</h3>
+        <p>This program swaps two numbers without using an extra variable.</p>
+        <a href="p3.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 4 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-ruler-combined"></i>
+        </div>
+        <h3>Area of Rectangle</h3>
+        <p>This program calculates the area of a rectangle using length multiplied by width.</p>
+        <a href="p4.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 5 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-circle"></i>
+        </div>
+        <h3>Area of Circle</h3>
+        <p>This program calculates the area of a circle using the formula π × radius × radius.</p>
+        <a href="p5.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 6 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-calculator"></i>
+        </div>
+        <h3>Even or Odd Number</h3>
+        <p>This program checks whether a given number is even or odd.</p>
+        <a href="p6.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 7 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-arrow-up-1-9"></i>
+        </div>
+        <h3>Largest of Two Numbers</h3>
+        <p>This program compares two numbers and displays the largest number.</p>
+        <a href="p7.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 8 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-chart-simple"></i>
+        </div>
+        <h3>Largest of Three Numbers</h3>
+        <p>This program compares three numbers and finds the largest number.</p>
+        <a href="p8.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 9 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-scale-balanced"></i>
+        </div>
+        <h3>Positive, Negative or Zero</h3>
+        <p>This program checks whether a given number is positive, negative, or zero.</p>
+        <a href="p9.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 10 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <h3>Student Grade Calculator</h3>
+        <p>This program calculates a student's grade according to their obtained marks.</p>
+        <a href="p10.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 11 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-percent"></i>
+        </div>
+        <h3>Simple Interest Calculator</h3>
+        <p>This program calculates simple interest using principal amount, rate, and time.</p>
+        <a href="p11.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 12 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-bolt"></i>
+        </div>
+        <h3>Electricity Bill Calculator</h3>
+        <p>This program calculates the electricity bill according to the number of units consumed.</p>
+        <a href="p12.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 13 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-money-bill-wave"></i>
+        </div>
+        <h3>Employee Gross Salary</h3>
+        <p>This program calculates an employee's gross salary by adding basic salary, HRA, and DA.</p>
+        <a href="p13.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 14 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-tags"></i>
+        </div>
+        <h3>Discount Calculator</h3>
+        <p>This program calculates the discount amount and final price of a product.</p>
+        <a href="p14.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 15 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-chart-pie"></i>
+        </div>
+        <h3>Percentage Calculator</h3>
+        <p>This program calculates the percentage obtained by a student based on total and obtained marks.</p>
+        <a href="p15.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 16 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-list-ol"></i>
+        </div>
+        <h3>Print Numbers from 1 to 10</h3>
+        <p>This program uses a loop to display numbers from 1 to 10.</p>
+        <a href="p16.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 17 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <h3>Sum of First 10 Numbers</h3>
+        <p>This program calculates the sum of the first 10 natural numbers using a loop.</p>
+        <a href="p17.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 18 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-table"></i>
+        </div>
+        <h3>Multiplication Table</h3>
+        <p>This program prints the multiplication table of a given number.</p>
+        <a href="p18.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 19 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-calculator"></i>
+        </div>
+        <h3>Factorial of a Number</h3>
+        <p>This program calculates the factorial of a given number by multiplying all positive integers from 1 to that number.</p>
+        <a href="p19.html" class="btn-project">Open Program</a>
+    </div>
+
+    <!-- prog 20 -->
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-arrow-rotate-left"></i>
+        </div>
+        <h3>Reverse a Number</h3>
+        <p>This program reverses the digits of a given number and displays the reversed number.</p>
+        <a href="p20.html" class="btn-project">Open Program</a>
+    </div>
+
+</div>
+    </section>
+
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
