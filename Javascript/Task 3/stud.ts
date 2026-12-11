@@ -1,4 +1,5 @@
 // all mark is define
+
 document.write("<h3>" + "All mark is show " + "</h3>");
 let mark : number[] = [80,70,60,90];
 document.write("All mark are hear = " + mark + "<br>" + "<hr>")
