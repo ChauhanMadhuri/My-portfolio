@@ -9,6 +9,9 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         html { scroll-behavior: smooth; }
@@ -336,7 +339,156 @@
             .contact-info {
                 padding: 22px;
             }
+            
         }
+
+
+        /* ================= LIVE PROJECTS SECTION ================= */
+        .live-projects-section {
+            background-color: #f8fafc !important;
+            color: #1e293b !important;
+            padding: 70px 0 !important;
+        }
+
+        .live-projects-section .section-title {
+            color: #1e293b !important;
+            font-size: 32px;
+            font-weight: 800;
+        }
+
+        .live-projects-section .section-title span { color: #f59e0b !important; }
+        .live-projects-section .section-subtitle { color: #64748b !important; font-size: 15px; }
+
+        .live-projects-section .live-project-card {
+            background-color: #ffffff !important;
+            color: #1e293b !important;
+            padding: 25px;
+            border: 1px solid #e2e8f0;
+            border-radius: 20px;
+            box-shadow: 0 12px 35px rgba(15,23,42,.10);
+            transition: .3s ease;
+        }
+
+        .live-projects-section .live-project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 18px 40px rgba(15,23,42,.16);
+        }
+
+        .live-projects-section .live-project-image { width: 100%; overflow: hidden; border-radius: 15px; }
+        .live-projects-section .live-project-image img {
+            display: block; width: 100%; height: 380px; object-fit: cover; border-radius: 15px;
+        }
+
+        .live-projects-section .project-label {
+            display: inline-block; color: #d97706 !important; font-size: 12px;
+            font-weight: 700; letter-spacing: 1px;
+        }
+        .live-projects-section .project-label i { font-size: 8px; }
+        .live-projects-section .project-name { color: #111827 !important; font-size: 27px; font-weight: 800; }
+        .live-projects-section .project-description { color: #64748b !important; font-size: 14px; line-height: 1.8; }
+        .live-projects-section .project-subheading { color: #1e293b !important; font-size: 16px; font-weight: 700; }
+        .live-projects-section .project-subheading i { color: #f59e0b !important; }
+        .live-projects-section .project-features { padding-left: 20px; margin-bottom: 0; }
+        .live-projects-section .project-features li { color: #64748b !important; font-size: 13px; margin-bottom: 7px; }
+        .live-projects-section .project-tech-stack { display: flex; flex-wrap: wrap; gap: 8px; }
+        .live-projects-section .project-tech-stack span {
+            background-color: #fff7ed !important; color: #b45309 !important;
+            border: 1px solid #fde2a7; padding: 7px 12px; border-radius: 20px;
+            font-size: 12px; font-weight: 600;
+        }
+        .live-projects-section .project-extra-info p { color: #475569 !important; font-size: 13px; margin-bottom: 9px; }
+        .live-projects-section .project-extra-info strong { color: #1e293b !important; }
+        .live-projects-section .live-status { color: #16a34a !important; font-weight: 600; }
+        .live-projects-section .project-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+        .live-projects-section .project-buttons .btn {
+            padding: 10px 20px; border-radius: 25px; font-size: 13px; font-weight: 600;
+        }
+        .live-projects-section .project-buttons .btn-warning {
+            background-color: #f59e0b !important; border-color: #f59e0b !important; color: #ffffff !important;
+        }
+        .live-projects-section .project-buttons .btn-warning:hover {
+            background-color: #d97706 !important; border-color: #d97706 !important;
+        }
+        .live-projects-section .project-buttons .btn-outline-dark {
+            color: #1e293b !important; border-color: #1e293b !important; background: transparent !important;
+        }
+        .live-projects-section .project-buttons .btn-outline-dark:hover {
+            background-color: #1e293b !important; color: #ffffff !important;
+        }
+
+        @media (max-width: 767px) {
+            .live-projects-section { padding: 45px 0 !important; }
+            .live-projects-section .live-project-card { padding: 15px; }
+            .live-projects-section .live-project-image img { height: 230px; }
+            .live-projects-section .project-name { font-size: 22px; }
+            .live-projects-section .section-title { font-size: 26px; }
+        }
+
+
+
+        /* ================= ALTERNATE DARK / LIGHT SECTIONS ================= */
+        /* Typography */
+        body, button, input, textarea, select {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* 1. Home - Dark */
+        .hero { background-color: #0f172a !important; }
+
+        /* 2. About - Light */
+        .about-section { background-color: #f8fafc !important; color: #1e293b !important; }
+
+        /* 3. Live Projects - Dark */
+        .live-projects-section { background: #0f172a !important; color: #e2e8f0 !important; }
+        .live-projects-section .section-title { color: #ffffff !important; }
+        .live-projects-section .section-subtitle { color: #cbd5e1 !important; }
+        .live-projects-section .live-project-card {
+            background: #1e293b !important; color: #e2e8f0 !important;
+            border: 1px solid #334155 !important;
+            box-shadow: 0 12px 35px rgba(0,0,0,.22) !important;
+        }
+        .live-projects-section .project-name,
+        .live-projects-section .project-subheading,
+        .live-projects-section .project-extra-info strong { color: #f8fafc !important; }
+        .live-projects-section .project-description,
+        .live-projects-section .project-features li,
+        .live-projects-section .project-extra-info p { color: #cbd5e1 !important; }
+        .live-projects-section .project-tech-stack span {
+            background: #334155 !important; color: #fbbf24 !important;
+            border-color: #475569 !important;
+        }
+        .live-projects-section .project-buttons .btn-outline-dark {
+            color: #f8fafc !important; border-color: #f8fafc !important;
+        }
+        .live-projects-section .project-buttons .btn-outline-dark:hover {
+            background: #f8fafc !important; color: #0f172a !important;
+        }
+
+        /* 4. Skills - Light */
+        #skill { background: #f8fafc !important; color: #1e293b !important; }
+        #skill .section-title { color: #1e293b !important; }
+        #skill .skill-card { background: #ffffff !important; color: #1e293b !important; }
+        #skill .skill-card h4, #skill .skill-card h5, #skill .skill-card p { color: #1e293b !important; }
+
+        /* 5. Projects - Dark */
+        .project-section { background: #0f172a !important; color: #e2e8f0 !important; }
+        .project-section .section-title { color: #ffffff !important; }
+        .project-section .project-card { background: #1e293b !important; color: #e2e8f0 !important; border: 1px solid #334155; }
+        .project-section .project-card h5, .project-section .project-card p { color: #f8fafc !important; }
+
+        /* 6. Contact - Light */
+        .contact-section { background: #f8fafc !important; color: #1e293b !important; }
+        .contact-section .section-title,
+        .contact-section h3,
+        .contact-section .text-white { color: #1e293b !important; }
+        .contact-section .text-light { color: #64748b !important; }
+        .contact-info { background: #ffffff !important; color: #334155 !important; border: 1px solid #e2e8f0 !important; }
+        .contact-info h3, .contact-info h5, .contact-info p, .contact-info a { color: #334155 !important; }
+        .contact-form { background: #ffffff !important; }
+
+        /* Footer remains dark to finish the page */
+        .footer { background: #0f172a !important; }
+
     </style>
 </head>
 
@@ -361,6 +513,7 @@
                 <a href="#about" class="nav-link">About</a>
                 <a href="#skill" class="nav-link">Skills</a>
                 <a href="#project" class="nav-link">Projects</a>
+                <a href="#live-projects" class="nav-link">Live Projects</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
 
@@ -386,6 +539,7 @@
             <a href="#about" class="text-decoration-none text-dark fs-5" data-bs-dismiss="offcanvas">About</a>
             <a href="#skill" class="text-decoration-none text-dark fs-5" data-bs-dismiss="offcanvas">Skills</a>
             <a href="#project" class="text-decoration-none text-dark fs-5" data-bs-dismiss="offcanvas">Projects</a>
+            <a href="#live-projects" class="text-decoration-none text-dark fs-5" data-bs-dismiss="offcanvas">Live Projects</a>
             <a href="#contact" class="text-decoration-none text-dark fs-5" data-bs-dismiss="offcanvas">Contact</a>
             <a href="resume.pdf" download class="btn btn-outline-dark mt-2 rounded-pill">
                 <i class="fa-solid fa-download me-1"></i> Download Resume
@@ -550,6 +704,152 @@
         </div>
     </div>
 </section>
+
+<!-- ================= LIVE PROJECTS SECTION START ================= -->
+
+<section id="live-projects" class="live-projects-section py-5">
+
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-5">
+            <h2 class="section-title">
+                My <span>Live Projects</span>
+            </h2>
+
+            <p class="section-subtitle">
+                Real-world applications designed, developed and deployed by me.
+            </p>
+        </div>
+
+
+        <!-- Project 1 -->
+        <div class="live-project-card row align-items-center g-4 mb-5">
+
+            <!-- LEFT SIDE IMAGE -->
+            <div class="col-lg-6">
+
+                <div class="live-project-image">
+                    <img src="project.png"
+                         alt="Inventory Management System"
+                         class="img-fluid">
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT SIDE INFORMATION -->
+            <div class="col-lg-6">
+
+                <div class="live-project-info">
+
+                    <span class="project-label">
+                        <i class="fas fa-circle"></i> LIVE PROJECT
+                    </span>
+
+                    <h3 class="project-name mt-3">
+                        Inventory Management System
+                    </h3>
+
+                    <p class="project-description">
+                        A full-stack Inventory Management System developed
+                        to simplify and organize inventory operations.
+                        This application helps manage products, categories,
+                        stock, suppliers and customer orders through
+                        an easy-to-use web interface.
+                    </p>
+
+
+                    <!-- Project Details -->
+                    <h5 class="project-subheading">
+                        <i class="fas fa-star"></i> Key Features
+                    </h5>
+
+                    <ul class="project-features">
+                        <li>Separate Admin and Customer Panels</li>
+                        <li>Product and Category Management</li>
+                        <li>Inventory and Stock Management</li>
+                        <li>Customer Order Management</li>
+                        <li>Supplier Management</li>
+                        <li>Login and Authentication System</li>
+                        <li>Responsive User Interface</li>
+                    </ul>
+
+
+                    <!-- Technologies -->
+                    <h5 class="project-subheading mt-4">
+                        <i class="fas fa-code"></i> Technologies Used
+                    </h5>
+
+                    <div class="project-tech-stack">
+
+                        <span>MongoDB</span>
+                        <span>Express.js</span>
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Tailwind CSS</span>
+                        <span>JavaScript</span>
+                        <span>Git & GitHub</span>
+
+                    </div>
+
+
+                    <!-- Project Information -->
+                    <div class="project-extra-info mt-4">
+
+                        <p>
+                            <strong>Project Type:</strong>
+                            Full Stack Web Application
+                        </p>
+
+                        <p>
+                            <strong>Development:</strong>
+                            Frontend & Backend
+                        </p>
+
+                        <p>
+                            <strong>Status:</strong>
+                            <span class="live-status">
+                                <i class="fas fa-circle"></i> Live & Deployed
+                            </span>
+                        </p>
+
+                    </div>
+
+
+                    <!-- Project Links -->
+                    <div class="project-buttons mt-4">
+
+                        <a href="YOUR_LIVE_PROJECT_LINK"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-warning">
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+                        </a>
+
+                        <a href="https://github.com/ChauhanMadhuri/Inventory-Management-System"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline-dark">
+                            <i class="fab fa-github"></i>
+                            GitHub
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= LIVE PROJECTS SECTION END ================= -->
+
 
 <!-- SKILLS -->
 <section id="skill" class="py-5">
